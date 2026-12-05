@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My Bujji 💗</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating hearts background -->
+    <div class="hearts" id="hearts"></div>
+
+    <!-- STEP 1: Animated envelope -->
+    <section class="intro-screen" id="intro">
+
+        <div class="intro-content">
+
+            <p class="small-text">YOU HAVE A LITTLE SURPRISE 💌</p>
+
+            <h2>A Letter For You</h2>
+
+            <p class="subtitle">
+                Someone has something special to tell you...
+            </p>
+
+            <button class="envelope-button" onclick="openEnvelope()">
+
+                <div class="envelope" id="envelope">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="letter">
+                        <span>For My Bujji 💗</span>
+                        <span>Open Me 🥹</span>
+                    </div>
+
+                    <div class="envelope-front"></div>
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="envelope-heart">💗</div>
+
+                </div>
+
+            </button>
+
+            <p class="envelope-hint">
+                Tap the envelope to open your surprise ❤️
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- STEP 2: Welcome screen -->
+    <section class="hero" id="hero">
+
+        <div class="hero-content">
+
+            <p class="small-text">A LITTLE SURPRISE FOR YOU ✨</p>
+
+            <div class="welcome-heart">💗</div>
+
+            <h1>Hey Bujji 💗💝</h1>
+
+            <p class="subtitle">
+                Out of all the unexpected things in life,
+                meeting you was my favourite one.
+            </p>
+
+            <p class="welcome-message">
+                I have a little something from my heart...
+            </p>
+
+            <button class="main-button" onclick="showStory()">
+                Discover Your Surprise 💌
+            </button>
+
+            <p class="bottom-text">
+                Made with endless love, just for you ❤️
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- STEP 3: Our love story -->
+    <section class="story hidden" id="story">
+
+        <p class="small-text">OUR LITTLE STORY</p>
+
+        <h2>Who knew it would be us? 🥹</h2>
+
+        <div class="story-card">
+
+            <p>
+                We first met online, and honestly, I never imagined
+                that a simple introduction would bring us this close.
+            </p>
+
+            <p>
+                As time passed, I discovered something truly special
+                about you. Your beautiful character, your caring
+                nature, and the way you always look after me.
+            </p>
+
+            <p>
+                What touches my heart even more is the love and
+                respect you show towards my family. That means
+                more to me than words can explain.
+            </p>
+
+            <p>
+                I always dreamed of having a life partner who would
+                understand me, care for me, stand beside me, and
+                treat my family with love and respect.
+            </p>
+
+            <p>
+                And guess what? I found all those beautiful qualities
+                in you. ❤️
+            </p>
+
+            <p>
+                I never planned for a random online meeting to become
+                such an important part of my life.
+                But today, I can't imagine my future without you.
+            </p>
+
+            <h3>
+                You're my favourite unexpected blessing. 💗
+            </h3>
+
+        </div>
+
+        <button class="main-button" onclick="showProposal()">
+            One More Thing... 🙈
+        </button>
+
+    </section>
+
+
+    <!-- STEP 4: Final proposal -->
+    <section class="proposal hidden" id="proposal">
+
+        <div class="heart-icon">💗</div>
+
+        <p class="small-text">THIS IS THE MOMENT</p>
+
+        <h2>Bujji, will you be mine forever? ❤️</h2>
+
+        <p class="subtitle">
+            I promise to care for you, make you smile,
+            respect your dreams, and choose you every day. 🥹
+        </p>
+
+        <div class="button-group">
+
+            <button class="yes-button" onclick="sayYes()">
+                YES! 💍❤️
+            </button>
+
+            <button class="no-button" id="noButton" onclick="sayNo()">
+                NO 🙈
+            </button>
+
+        </div>
+
+        <div id="answer" class="answer"></div>
+
+    </section>
+
+
+<!-- STEP 5: SECRET LOVE LETTER -->
+
+<section class="secret-letter hidden" id="secretLetter">
+
+    <p class="small-text">ONE LAST SURPRISE 💌</p>
+
+    <h2>A Little Letter From My Heart</h2>
+
+    <p class="subtitle">
+        Bujji, this message is only for you. ❤️
+    </p>
+
+    <button class="letter-button" onclick="revealLetter()">
+
+        <div class="secret-envelope" id="secretEnvelope">
+
+            <div class="secret-paper">
+                <span>My Dearest Bujji 💗</span>
+                <span>Open Your Letter</span>
+            </div>
+
+            <div class="secret-flap"></div>
+
+            <div class="secret-seal">💗</div>
+
+        </div>
+
+    </button>
+
+    <p class="letter-hint" id="letterHint">
+        Tap to open your secret letter 🥹
+    </p>
+
+    <div class="letter-content hidden" id="letterContent">
+
+        <h3>My Dearest Bujji, ❤️</h3>
+
+        <p>
+            I don't know how a simple online introduction
+            became one of the most beautiful parts of my life.
+        </p>
+
+        <p>
+            I love the way you care for me, understand me,
+            and respect the people who mean so much to me.
+        </p>
+
+        <p>
+            I may not be perfect, but I promise to keep
+            learning, growing and making beautiful memories
+            with you.
+        </p>
+
+        <p>
+            I want to celebrate your happiness, support your
+            dreams and stand beside you through every chapter
+            of life.
+        </p>
+
+        <h3>Thank you for being you, Bujji. 💗</h3>
+
+        <h2>Forever yours! ❤️</h2>
+
+        <p class="signature">
+            With lots of love,<br>
+            Your favourite person 🥰
+        </p>
+
+        <div class="letter-hearts">💗 💖 💝 🌹 🦋</div>
+
+<button class="surprise-button" onclick="revealTinySurprise()">
+    One more little surprise? 🥹
+</button>
+
+<div id="tinySurprise" class="surprise-message hidden"></div>
+
+    </div>
+
+</section>
+
+    <!-- Background music -->
+    <audio id="backgroundMusic" src="music.mp3" loop></audio>
+
+    <button
+        class="music-toggle"
+        id="musicToggle"
+        onclick="toggleMusic()"
+        aria-pressed="false">
+        ♫ Play music
+    </button>
+
+
+    <footer>
+        <p>Forever starts with a little YES... 💗</p>
+        <p>Created with endless love ❤️</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
