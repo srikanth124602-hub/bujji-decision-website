@@ -4,7 +4,14 @@
 // ==================================
 
 function openEnvelope() {
+// Start romantic background music
+const music = document.getElementById("backgroundMusic");
 
+music.volume = 0.5;
+
+music.play().catch(error => {
+    console.log("Music playback needs user interaction.");
+});
     const envelope = document.getElementById("envelope");
     const intro = document.getElementById("intro");
 
